@@ -1,0 +1,34 @@
+﻿@model WebApplication1.Models.Student
+
+<h2>Đăng ký chuyên ngành</h2>
+
+<form asp-action="Index" method="post">
+    <div>
+        <label>MSSV:</label>
+        <input asp-for="MSSV" />
+    </div>
+
+    <div>
+        <label>Họ tên:</label>
+        <input asp-for="HoTen" />
+    </div>
+
+    <div>
+        <label>Điểm TB:</label>
+        <input asp-for="DiemTB" type="number" step="0.01" />
+    </div>
+
+    <div>
+        <label>Chuyên ngành:</label>
+        <select asp-for="ChuyenNganh">
+            <option value="CNPM">CNPM</option>
+            <option value="HTTT">HTTT</option>
+            <option value="ANM">ANM</option>
+            <option value="TTNT">TTNT</option>
+            <option value="MMT">MMT</option>
+        </select>
+    </div>
+
+    <button type="submit">Đăng ký</button>
+</form>
+
